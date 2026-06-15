@@ -2,7 +2,7 @@
 
 Founder. Building **[Relvara](https://relvara.ai)** — an AI-native real estate platform — and **[Kabuto Club](https://www.kabutoclub.com)**, premium boxing fightwear designed in Japan.
 
-D1 soccer at Lehigh (Finance + Marketing, '27). Licensed agent at eXp Realty Ohio. Based in Cincinnati.
+D1 soccer at Lehigh (Finance + Applied Physics, '28). Licensed agent at eXp Realty Ohio. Based in Cincinnati.
 
 ### Currently shipping
 
