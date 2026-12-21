@@ -11,7 +11,7 @@ D1 soccer background at Lehigh. Licensed agent at eXp Realty Ohio.
 - **[Relvara](https://relvara.ai)** — AI Manager + Brain for solo and small-team agents.
 - **[Zensen Media](https://zensenmedia.com)** — Practical AI education, systems and automation.
 - **[Kabuto Club](https://www.kabutoclub.com)** — Premium boxing brand designed in Japan.
-- **[Kurilec Minute](https://kurilecminute.beehiiv.com)** — Newsletter on AI for builders.
+- **[The DeRoussel Minute](https://thethomasderoussel.com/newsletter/)** — AI tools, practical workflows and notes on what I’m building.
 
 ### Stack I reach for
 
