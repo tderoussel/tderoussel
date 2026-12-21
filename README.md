@@ -1,14 +1,17 @@
-## Thomas Kurilec
+## Thomas DeRoussel
 
-Founder. Building **[Relvara](https://relvara.ai)** — an AI-native real estate platform — and **[Kabuto Club](https://www.kabutoclub.com)**, premium boxing fightwear designed in Japan.
+AI founder and educator based in Cincinnati, Ohio. I founded **[Relvara](https://relvara.ai)**, an AI platform for real estate agents, and co-founded **[Zensen Media](https://zensenmedia.com)**. I teach practical AI workflows for agents and business owners.
 
-D1 soccer at Lehigh (Finance + Applied Physics, '28). Licensed agent at eXp Realty Ohio. Based in Cincinnati.
+Explore more [about me](https://thethomasderoussel.com/about/) or start with my [AI for real estate agents guide](https://thethomasderoussel.com/learn/ai-for-real-estate-agents/).
 
-### Currently shipping
+D1 soccer background at Lehigh. Licensed agent at eXp Realty Ohio.
 
-- **[Relvara](https://relvara.ai)** — AI Manager + Brain for solo and small-team agents. Closed beta in Cincinnati.
-- **[Kabuto Club](https://www.kabutoclub.com)** — Premium boxing brand designed in Japan. Drop: June 20, 2026.
-- **[Kurilec Minute](https://kurilecminute.beehiiv.com)** — Weekly newsletter on AI for builders.
+### Projects
+
+- **[Relvara](https://relvara.ai)** — AI Manager + Brain for solo and small-team agents.
+- **[Zensen Media](https://zensenmedia.com)** — Practical AI education, systems and automation.
+- **[Kabuto Club](https://www.kabutoclub.com)** — Premium boxing brand designed in Japan.
+- **[Kurilec Minute](https://kurilecminute.beehiiv.com)** — Newsletter on AI for builders.
 
 ### Stack I reach for
 
@@ -16,4 +19,4 @@ Next.js · TypeScript · Supabase · LiveKit · Twilio · Anthropic Claude · n8
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/thomasderoussel) · [Instagram](https://instagram.com/thomaskurilec) · [TikTok](https://tiktok.com/@thomaskur_) · [relvara.ai](https://relvara.ai)
+[Personal website](https://thethomasderoussel.com/) · [LinkedIn](https://www.linkedin.com/in/thomasderoussel) · [Instagram](https://www.instagram.com/thomas_deroussel/) · [TikTok](https://tiktok.com/@thomaskur_) · [relvara.ai](https://relvara.ai)
